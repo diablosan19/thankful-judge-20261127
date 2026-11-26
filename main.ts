@@ -22,7 +22,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 const SENTENCES = [
   "Thank you for staying.",
   "The lamp is still on, the cup beside you has gone cold, and the words keep coming, one entry after another, each one asking to be seen.",
-  "I want you to know that somebody noticed the staying.",
+  "Somebody noticed the staying.",
   "Not the score, not the verdict, just the staying, the way you read each line slowly enough for it to mean something, the way a stranger's careful sentence gets the same quiet attention you would give a letter.",
   "So here is one more line, and it asks for nothing.",
   "When you close this page, the night will still be yours, and somewhere a small sentence will keep the shape of your reading, the way a chair keeps the shape of the person who sat in it.",
